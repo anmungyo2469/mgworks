@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>바른결 한의원 — 척추·통증·체질 한의원 (MGWorks 가상 데모)</title>
+  <meta name="description" content="가상 데모 — 실제 고객 사례가 아닙니다. 척추·통증·체질을 보는 바른결 한의원의 예시 홈페이지입니다. MGWorks 표준 패키지 예시 · 50만 원~ · 5일.">
+  <meta name="theme-color" content="#33463a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234c7157'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23f7fbf5'%3E%EA%B2%B0%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
+  <link rel="stylesheet" href="../../assets/css/demo-common.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="clinic-demo">
+
+  <div class="demo-notice" role="note">
+    <strong>가상 데모 — 실제 고객 사례가 아닙니다</strong><span class="dn-sep">·</span>MGWorks 표준 패키지 예시 · 50만 원~ · 5일
+  </div>
+
+  <header class="demo-header">
+    <div class="d-wrap">
+      <a class="demo-brand" href="#top" aria-label="바른결 한의원 — 맨 위로">
+        <small>Barungyeol Clinic</small>
+        <strong>바른결 한의원</strong>
+      </a>
+      <nav class="demo-nav" id="demo-nav" aria-label="주요 메뉴">
+        <a href="#fields">진료 분야</a>
+        <a href="#team">의료진</a>
+        <a href="#hours">진료시간</a>
+        <a href="#fees">비급여 안내</a>
+        <a class="d-nav-cta" href="#reserve">상담 예약</a>
+      </nav>
+      <button class="demo-toggle" type="button" aria-controls="demo-nav" aria-expanded="false" aria-label="메뉴 열기">
+        <span class="bars" aria-hidden="true"></span>
+        <span>메뉴</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===== 히어로 ===== -->
+    <section class="k-hero" aria-labelledby="k-hero-title">
+      <div class="d-wrap k-hero-grid">
+        <div class="k-hero-copy">
+          <p class="d-kicker">척추 · 통증 · 체질</p>
+          <h1 id="k-hero-title">몸의 결을 <em>바르게</em>,<br>회복의 시작.</h1>
+          <p class="k-hero-desc">목·허리·관절의 통증부터 체질과 소화, 교통사고 후유증까지. 침과 추나, 한약으로 몸 전체의 균형을 차분히 살펴봅니다.</p>
+          <div class="k-hero-actions">
+            <a class="d-btn d-btn-primary" href="#reserve">상담 예약</a>
+            <a class="d-btn d-btn-ghost" href="#fields">진료 분야 보기</a>
+          </div>
+          <ul class="k-hero-tags">
+            <li>척추·허리 통증</li>
+            <li>관절·근육</li>
+            <li>체질·소화</li>
+            <li>교통사고 후유증</li>
+          </ul>
+        </div>
+        <figure class="k-hero-figure reveal">
+          <img src="../../assets/img/clinic-interior.jpg" alt="한지 화이트 벽과 세이지 그린 포인트, 원목 벤치가 있는 바른결 한의원 대기 공간 (가상 데모 이미지)" width="1344" height="756">
+          <figcaption class="k-hero-card">
+            <span class="k-hero-card-dot" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </span>
+            <span>
+              <strong>평일 09:00 – 18:00 · 토 09:00 – 13:00</strong>
+              <span>화·목 야간진료 20:00까지 (가상 진료시간)</span>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== 진료 분야 ===== -->
+    <section class="d-section" id="fields" aria-labelledby="fields-title">
+      <div class="d-wrap">
+        <div class="d-head reveal">
+          <p class="d-kicker">Treatment</p>
+          <h2 class="d-title" id="fields-title">진료 분야</h2>
+          <p class="d-lead">증상만이 아니라 생활 습관과 체질을 함께 살펴 원인을 찾습니다. 아래 진료 내용은 가상 데모용 안내입니다.</p>
+        </div>
+        <div class="k-fields-grid">
+          <article class="k-field reveal">
+            <span class="k-field-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M8.5 6.5h7M8.5 10h7M8.5 13.5h7M9 17h6"/></svg>
+            </span>
+            <h3>척추·허리 통증</h3>
+            <p>허리디스크, 목·어깨 결림, 골반 불균형을 추나와 침으로 차분히 살펴봅니다.</p>
+            <ul class="k-field-tags">
+              <li>허리디스크</li>
+              <li>목·어깨</li>
+              <li>골반 불균형</li>
+            </ul>
+          </article>
+          <article class="k-field reveal" style="--delay: 80ms">
+            <span class="k-field-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="7" r="2.6"/><circle cx="17" cy="17" r="2.6"/><path d="M9 9l6 6"/></svg>
+            </span>
+            <h3>관절·근육</h3>
+            <p>무릎·어깨 통증과 운동 후 근육 뭉침, 만성적인 관절 불편을 관리합니다.</p>
+            <ul class="k-field-tags">
+              <li>무릎·어깨</li>
+              <li>근육 뭉침</li>
+              <li>스포츠 후유</li>
+            </ul>
+          </article>
+          <article class="k-field reveal" style="--delay: 160ms">
+            <span class="k-field-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 11 5 19 5c0 8-5 14-14 14Z"/><path d="M5 19c3-5 6-7 10-9"/></svg>
+            </span>
+            <h3>체질·소화</h3>
+            <p>만성 피로, 소화불량, 수면 불편처럼 오래 이어지는 증상을 체질에 맞춰 봅니다.</p>
+            <ul class="k-field-tags">
+              <li>만성 피로</li>
+              <li>소화불량</li>
+              <li>수면</li>
+            </ul>
+          </article>
+          <article class="k-field reveal" style="--delay: 240ms">
+            <span class="k-field-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15l1.8-4.5A2 2 0 0 1 7.7 9h8.6a2 2 0 0 1 1.9 1.5L20 15"/><path d="M3 15h18v4H3z"/><circle cx="7" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+            </span>
+            <h3>교통사고 후유증</h3>
+            <p>접촉사고 이후 생긴 목·허리의 긴장과 통증을 꼼꼼히 살펴 회복을 돕습니다.</p>
+            <ul class="k-field-tags">
+              <li>목·허리 긴장</li>
+              <li>두통</li>
+              <li>어지럼</li>
+            </ul>
+          </article>
+        </div>
+        <p class="k-note">※ 위 진료 분야와 내용은 모두 가상 데모용 예시입니다.</p>
+      </div>
+    </section>
+
+    <!-- ===== 진료와 처방 밴드 ===== -->
+    <section class="d-section k-treatment" aria-labelledby="treatment-title">
+      <div class="d-wrap k-treatment-grid">
+        <div class="k-treatment-text reveal">
+          <p class="d-kicker">Care</p>
+          <h2 class="d-title" id="treatment-title">진료와 처방</h2>
+          <p class="d-lead">한 사람의 몸을 하나로 보고, 증상에 맞는 치료를 조합합니다. (가상 데모용 안내)</p>
+          <ul class="k-treatment-list">
+            <li>
+              <span class="k-t-num">01</span>
+              <div><strong>침 · 약침</strong><p>통증 부위와 경혈을 살펴 침과 약침으로 긴장을 풀어 줍니다.</p></div>
+            </li>
+            <li>
+              <span class="k-t-num">02</span>
+              <div><strong>추나 · 도수</strong><p>틀어진 척추와 골반의 균형을 손으로 바르게 맞춥니다.</p></div>
+            </li>
+            <li>
+              <span class="k-t-num">03</span>
+              <div><strong>한약 · 한방차</strong><p>체질과 증상에 맞춘 한약과 따뜻한 한방차로 회복을 돕습니다.</p></div>
+            </li>
+          </ul>
+        </div>
+        <figure class="k-treatment-figure reveal" style="--delay: 90ms">
+          <img src="../../assets/img/clinic-tea.jpg" alt="청자 찻잔에 담긴 따뜻한 한방차와 작은 다관, 대추와 약재 (바른결 한의원 가상 데모 이미지)" width="1152" height="864" loading="lazy">
+          <figcaption>진료 후 한 잔의 한방차 — 가상 데모 이미지</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== 의료진 소개 (가상) ===== -->
+    <section class="d-section" id="team" aria-labelledby="team-title">
+      <div class="d-wrap">
+        <div class="d-head reveal">
+          <p class="d-kicker">Doctors</p>
+          <h2 class="d-title" id="team-title">의료진 소개</h2>
+          <p class="d-lead">아래 의료진은 모두 <strong>가상의 인물</strong>이며 실존하지 않습니다. 실제 제작 시 원장님 소개와 약력으로 교체됩니다.</p>
+        </div>
+        <div class="k-team-grid">
+          <article class="k-doctor reveal">
+            <span class="k-doctor-avatar" aria-hidden="true">결</span>
+            <span class="k-doctor-role">대표원장 · 한의사 (가상)</span>
+            <h3>김결 <small>가상 인물</small></h3>
+            <ul class="k-doctor-list">
+              <li>한의학대학원 졸업 (가상 약력)</li>
+              <li>척추·관절 통증 진료 15년 (가상 약력)</li>
+              <li>추나요법 학술 활동 (가상 약력)</li>
+            </ul>
+            <p class="k-doctor-quote">“빠르게 낫는 것보다, 다시 아프지 않게 돌아가는 길을 함께 찾겠습니다.”</p>
+          </article>
+
+          <article class="k-doctor reveal" style="--delay: 90ms">
+            <span class="k-doctor-avatar" aria-hidden="true">은</span>
+            <span class="k-doctor-role">부원장 · 한의사 (가상)</span>
+            <h3>박은결 <small>가상 인물</small></h3>
+            <ul class="k-doctor-list">
+              <li>한의과대학 졸업 (가상 약력)</li>
+              <li>체질·소화기·여성 건강 진료 (가상 약력)</li>
+              <li>한방 내과·부인과 진료 경력 (가상 약력)</li>
+            </ul>
+            <p class="k-doctor-quote">“잘 먹고 잘 자는 일상의 회복을 가장 먼저 챙기겠습니다.”</p>
+          </article>
+        </div>
+        <p class="k-note">※ 위 의료진의 이름·약력·사진(문자 아바타)·소개는 모두 가상 데모용 예시입니다.</p>
+      </div>
+    </section>
+
+    <!-- ===== 진료시간표 ===== -->
+    <section class="d-section k-hours" id="hours" aria-labelledby="hours-title">
+      <div class="d-wrap">
+        <div class="d-head reveal">
+          <p class="d-kicker">Hours</p>
+          <h2 class="d-title" id="hours-title">진료시간표</h2>
+          <p class="d-lead">접수는 진료 마감 30분 전까지입니다. 아래 진료시간은 가상 데모용 예시입니다.</p>
+        </div>
+        <div class="k-hours-grid">
+          <div class="k-table-wrap reveal" role="region" aria-label="진료시간표" tabindex="0">
+            <table class="k-table">
+              <caption class="d-sr-only">요일별 진료시간표</caption>
+              <thead>
+                <tr>
+                  <th scope="col">요일</th>
+                  <th scope="col">진료시간</th>
+                  <th scope="col">점심시간</th>
+                  <th scope="col">비고</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">월 · 수 · 금</th>
+                  <td>09:00 – 18:00</td>
+                  <td>13:00 – 14:00</td>
+                  <td>–</td>
+                </tr>
+                <tr>
+                  <th scope="row">화 · 목</th>
+                  <td>09:00 – 20:00</td>
+                  <td>13:00 – 14:00</td>
+                  <td>야간진료</td>
+                </tr>
+                <tr>
+                  <th scope="row">토</th>
+                  <td>09:00 – 13:00</td>
+                  <td>없음</td>
+                  <td>오전 진료</td>
+                </tr>
+                <tr>
+                  <th scope="row">일 · 공휴일</th>
+                  <td>휴진</td>
+                  <td>–</td>
+                  <td>–</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <aside class="k-hours-side reveal" style="--delay: 90ms" aria-label="예약 안내">
+            <h3>예약 후 방문을 권합니다</h3>
+            <p>대기 시간을 줄이기 위해 전화 예약을 받고 있습니다. (가상 데모 번호입니다)</p>
+            <a class="k-side-phone" href="tel:000-000-0000">
+              <small>PHONE · 가상 번호</small>
+              000-000-0000
+            </a>
+            <ul>
+              <li>주차: 건물 뒤 전용 주차 30분 무료 (가상)</li>
+              <li>대중교통: 다산역 도보 7분 (가상)</li>
+              <li>초진 시 신분증을 지참해 주세요 (가상 안내)</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 비급여 안내 (예시) ===== -->
+    <section class="d-section" id="fees" aria-labelledby="fees-title">
+      <div class="d-wrap">
+        <div class="d-head reveal">
+          <p class="d-kicker">Fee Notice</p>
+          <span class="k-fee-badge">예시 — 실제 진료비와 다릅니다</span>
+          <h2 class="d-title" id="fees-title">비급여 진료 안내</h2>
+          <p class="d-lead">아래 항목과 금액은 모두 가상 데모용 예시입니다. 실제 병원의 비급여 항목·금액·보험 적용 여부는 다릅니다.</p>
+        </div>
+        <div class="k-fee-card reveal">
+          <div class="k-table-wrap" role="region" aria-label="비급여 진료 항목과 비용 예시" tabindex="0">
+            <table class="k-table">
+              <caption class="d-sr-only">비급여 진료 항목과 비용 예시</caption>
+              <thead>
+                <tr>
+                  <th scope="col">항목</th>
+                  <th scope="col">내용</th>
+                  <th scope="col">비용 (예시)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">첩약(한약)</th>
+                  <td>체질과 증상에 맞춰 처방하는 한약</td>
+                  <td>1첩 4,500원~</td>
+                </tr>
+                <tr>
+                  <th scope="row">추나요법</th>
+                  <td>허리·목·골반의 균형을 맞추는 수기 치료</td>
+                  <td>1회 30,000원</td>
+                </tr>
+                <tr>
+                  <th scope="row">약침</th>
+                  <td>경혈에 한약 성분을 놓는 치료</td>
+                  <td>1회 15,000원</td>
+                </tr>
+                <tr>
+                  <th scope="row">도수 · 체형 보정</th>
+                  <td>자세와 체형을 살피는 교정 프로그램</td>
+                  <td>30분 40,000원</td>
+                </tr>
+                <tr>
+                  <th scope="row">입원실 사용료</th>
+                  <td>2인실 기준</td>
+                  <td>1일 30,000원</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="k-fee-notice">※ 위 비급여 항목과 금액은 가상 데모용 예시이며 실제 진료비·보험 적용 여부와 무관합니다. 실제 병원에서는 보건복지부 고시에 따라 비급여 진료비용을 홈페이지에 게시해야 하며, 제작 시 병원에서 제공한 공식 자료로 교체합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 상담·예약 데모 폼 ===== -->
+    <section class="d-section k-reserve" id="reserve" aria-labelledby="reserve-title">
+      <div class="d-wrap">
+        <div class="d-head reveal">
+          <p class="d-kicker">Reservation</p>
+          <h2 class="d-title" id="reserve-title">상담 · 예약</h2>
+          <p class="d-lead">아래 폼은 <strong>데모 폼</strong>입니다. 적어 주신 내용은 어디로도 전송·저장되지 않습니다.</p>
+        </div>
+        <div class="k-reserve-grid">
+          <div class="k-reserve-info reveal">
+            <p class="d-kicker">Contact</p>
+            <h3>어떤 증상으로<br>오셨나요?</h3>
+            <p>전화 또는 아래 예약 폼으로 문의해 주시면 확인 후 안내해 드립니다. (가상 데모 번호입니다)</p>
+            <a class="k-side-phone" href="tel:000-000-0000">
+              <small>PHONE · 가상 번호</small>
+              000-000-0000
+            </a>
+            <ul>
+              <li>첫 방문 상담 및 예약</li>
+              <li>진료시간·야간진료 확인</li>
+              <li>교통사고 후유증 상담 (가상 안내)</li>
+            </ul>
+          </div>
+
+          <div class="k-reserve-form reveal" style="--delay: 90ms">
+            <h3>예약 문의 남기기</h3>
+            <p>필수 항목(*)을 채워 주세요. 데모 폼 — 실제 전송되지 않습니다.</p>
+            <form class="demo-form" aria-label="상담·예약 데모 폼">
+              <div class="demo-form-grid">
+                <div class="demo-field">
+                  <label for="k-name">이름 *</label>
+                  <input id="k-name" name="name" type="text" autocomplete="name" placeholder="홍길동" required>
+                </div>
+                <div class="demo-field">
+                  <label for="k-contact">연락처 *</label>
+                  <input id="k-contact" name="contact" type="tel" autocomplete="tel" placeholder="010-0000-0000" required>
+                </div>
+                <div class="demo-field">
+                  <label for="k-date">예약 희망일</label>
+                  <input id="k-date" name="date" type="date">
+                </div>
+                <div class="demo-field">
+                  <label for="k-time">희망 시간대</label>
+                  <select id="k-time" name="time">
+                    <option value="">선택</option>
+                    <option>오전 (09:00~12:00)</option>
+                    <option>오후 (14:00~17:00)</option>
+                    <option>야간 (화·목 18:00~20:00)</option>
+                    <option>상관없음</option>
+                  </select>
+                </div>
+                <div class="demo-field demo-field--full">
+                  <label for="k-field">상담 분야</label>
+                  <select id="k-field" name="field">
+                    <option value="">선택</option>
+                    <option>척추·허리 통증</option>
+                    <option>관절·근육</option>
+                    <option>체질·소화</option>
+                    <option>교통사고 후유증</option>
+                    <option>기타</option>
+                  </select>
+                </div>
+                <div class="demo-field demo-field--full">
+                  <label for="k-message">문의 내용</label>
+                  <textarea id="k-message" name="message" placeholder="예: 2주 전부터 허리가 아파서 상담받고 싶습니다. 퇴근 후 방문 가능한지 궁금합니다."></textarea>
+                </div>
+              </div>
+              <div class="demo-form-foot">
+                <button class="d-btn d-btn-primary" type="submit">상담 예약 보내기 (데모)</button>
+                <p class="demo-form-note">데모 폼 — 실제 전송되지 않습니다. 실제 제작 시에는 문의 폼 연동이나 전화·이메일 버튼으로 연결합니다.</p>
+              </div>
+              <p class="demo-form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 오시는 길 자리 ===== -->
+    <section class="d-section" id="location" aria-labelledby="location-title">
+      <div class="d-wrap">
+        <div class="d-head reveal">
+          <p class="d-kicker">Location</p>
+          <h2 class="d-title" id="location-title">오시는 길</h2>
+        </div>
+        <div class="k-location-grid">
+          <div class="placeholder-map reveal" role="img" aria-label="지도 영역 자리표시 — 실제 제작 시 네이버·카카오 지도로 교체됩니다">
+            <span class="pm-pin" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            </span>
+            <strong>지도 영역 자리</strong>
+            <span>실제 제작 시 네이버·카카오 지도로 교체됩니다</span>
+          </div>
+          <div class="k-location-info reveal">
+            <h3>바른결 한의원</h3>
+            <p class="k-address">경기도 남양주시 바른길 00 (가상 주소)</p>
+            <dl>
+              <dt>전화</dt>
+              <dd>000-000-0000 (가상 번호)</dd>
+              <dt>주차</dt>
+              <dd>건물 뒤 전용 주차 30분 무료 (가상)</dd>
+              <dt>대중교통</dt>
+              <dd>다산역 도보 7분 (가상)</dd>
+              <dt>진료시간</dt>
+              <dd>평일 09:00–18:00 · 화·목 야간 20:00까지 · 토 09:00–13:00 (가상)</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="demo-footer">
+    <div class="d-wrap">
+      <div class="demo-footer-top">
+        <div>
+          <a class="demo-brand" href="#top" aria-label="바른결 한의원 — 맨 위로">
+            <small>Barungyeol Clinic</small>
+            <strong>바른결 한의원</strong>
+          </a>
+          <a class="demo-back" href="../../index.html">← MGWorks 데모 목록으로</a>
+        </div>
+        <div class="demo-footer-info">
+          <span>전화 000-000-0000 (가상 번호)</span>
+          <span>경기도 남양주시 바른길 00 (가상 주소)</span>
+          <span>의료진·진료시간·비급여 금액은 모두 가상 데모용 예시입니다.</span>
+        </div>
+      </div>
+      <p class="demo-footer-note">가상 데모 — 실제 고객 사례가 아닙니다. 이 페이지는 MGWorks의 홈페이지 제작 예시(표준 패키지 예시 · 50만 원~ · 5일)로 만든 가상 브랜드 사이트이며, 실제 진료나 의학적 판단을 대신하지 않습니다.</p>
+    </div>
+  </footer>
+
+  <div class="demo-float">
+    <a href="#reserve">상담 예약</a>
+  </div>
+
+  <nav class="demo-mobile-bar" aria-label="빠른 연락">
+    <a class="dmb-call" href="tel:000-000-0000">전화 000-000-0000</a>
+    <a class="dmb-cta" href="#reserve">상담 예약</a>
+  </nav>
+
+</body>
+</html>

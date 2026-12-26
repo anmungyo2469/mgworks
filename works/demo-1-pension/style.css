@@ -1,0 +1,686 @@
+/* ==========================================================================
+   여울재 — 펜션·풀빌라 가상 데모 (MGWorks 표준 패키지 예시)
+   따뜻한 스톤/아이보리 + 포레스트 그린
+   ========================================================================== */
+
+:root {
+  --d-bg: #f4efe6;
+  --d-surface: #fbf8f2;
+  --d-ink: #22302a;
+  --d-muted: #67726a;
+  --d-line: rgba(34, 48, 42, 0.14);
+  --d-line-strong: rgba(34, 48, 42, 0.3);
+  --d-accent: #2f4a3b;
+  --d-accent-ink: #f8f4ec;
+  --d-accent-soft: rgba(47, 74, 59, 0.08);
+  --d-notice-bg: #2f4a3b;
+  --d-notice-ink: #f1ecdf;
+  --d-header-bg: rgba(244, 239, 230, 0.88);
+  --d-header-solid: #f4efe6;
+  --d-input-bg: #fffdf9;
+  --d-footer-bg: #22302a;
+  --d-footer-ink: #ece7da;
+  --warm: #9c6b43;
+  --warm-soft: #e7d8c4;
+}
+
+body {
+  background: var(--d-bg);
+}
+
+/* ---------- 히어로 ---------- */
+
+.p-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: min(88vh, 760px);
+  overflow: hidden;
+  color: #f6f2e8;
+}
+
+.p-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.p-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    to top,
+    rgba(20, 32, 26, 0.9) 0%,
+    rgba(20, 32, 26, 0.5) 36%,
+    rgba(20, 32, 26, 0.14) 68%,
+    rgba(20, 32, 26, 0.28) 100%
+  );
+}
+
+.p-hero-inner {
+  width: 100%;
+  padding: 130px 0 78px;
+}
+
+.p-hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: #e4d5b8;
+  text-transform: uppercase;
+}
+
+.p-hero-kicker::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: currentColor;
+}
+
+.p-hero h1 {
+  margin-top: 20px;
+  font-family: var(--d-font-heading);
+  font-size: clamp(2.4rem, 5.4vw, 4.2rem);
+  font-weight: 700;
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.28);
+}
+
+.p-hero p {
+  max-width: 46ch;
+  margin-top: 20px;
+  font-size: clamp(1rem, 1.3vw, 1.12rem);
+  line-height: 1.85;
+  color: #e6e2d5;
+}
+
+.p-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 34px;
+}
+
+.p-hero .d-btn-primary {
+  background: #f3eee1;
+  color: #22302a;
+}
+
+.p-hero .d-btn-ghost {
+  border-color: rgba(255, 255, 255, 0.5);
+  color: #fff;
+}
+
+.p-hero .d-btn-ghost:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.p-hero-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  margin-top: 40px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 13.5px;
+  color: #ebe7db;
+}
+
+.p-hero-facts li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.p-hero-facts li::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #d9c7a3;
+}
+
+/* ---------- 공간 소개 ---------- */
+
+.p-space-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.p-space-figure {
+  position: relative;
+}
+
+.p-space-figure img {
+  width: 100%;
+  aspect-ratio: 4 / 4.6;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.p-space-figure figcaption {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: rgba(20, 32, 26, 0.72);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: #f1ede2;
+  font-size: 12px;
+}
+
+.p-space-grid h2,
+.p-rooms .d-title,
+.p-guide .d-title,
+.p-reviews .d-title,
+.p-reserve .d-title,
+.p-location .d-title {
+  font-family: var(--d-font-heading);
+}
+
+.p-space-text p + p {
+  margin-top: 16px;
+}
+
+.p-feature-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 22px;
+  margin-top: 34px;
+  padding-top: 30px;
+  border-top: 1px solid var(--d-line);
+}
+
+.p-feature-list li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.p-feature-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: var(--d-accent-soft);
+  color: var(--d-accent);
+  font-size: 17px;
+}
+
+.p-feature-list strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.p-feature-list span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--d-muted);
+}
+
+@media (max-width: 900px) {
+  .p-space-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .p-space-figure img {
+    aspect-ratio: 16 / 11;
+  }
+}
+
+@media (max-width: 560px) {
+  .p-feature-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- 객실 카드 3종 ---------- */
+
+.p-rooms {
+  background: var(--d-surface);
+}
+
+.p-room-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.p-room {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 22px;
+  border: 1px solid var(--d-line);
+  background: var(--d-bg);
+  transition: transform 0.35s, box-shadow 0.35s;
+}
+
+.p-room:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 50px rgba(34, 48, 42, 0.12);
+}
+
+.p-room-media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.p-room-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.p-room:hover .p-room-media img {
+  transform: scale(1.05);
+}
+
+.p-room-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(34, 48, 42, 0.78);
+  color: #f3efe3;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.p-room-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 10px;
+  padding: 24px 24px 26px;
+}
+
+.p-room h3 {
+  font-family: var(--d-font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.p-room-meta {
+  font-size: 13px;
+  color: var(--warm);
+  font-weight: 600;
+}
+
+.p-room p {
+  flex: 1;
+  font-size: 0.94rem;
+  line-height: 1.75;
+  color: var(--d-muted);
+}
+
+.p-room-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin-top: 6px;
+  padding-top: 16px;
+  border-top: 1px solid var(--d-line);
+  font-size: 13px;
+  color: var(--d-muted);
+}
+
+.p-room-price strong {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--d-ink);
+}
+
+@media (max-width: 960px) {
+  .p-room-grid {
+    grid-template-columns: 1fr;
+    max-width: 540px;
+  }
+}
+
+.p-room-note,
+.p-guide-note {
+  margin-top: 20px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--d-muted);
+}
+
+.p-rooms .p-room-note {
+  max-width: 720px;
+}
+
+/* ---------- 이용 · 환불 안내 ---------- */
+
+.p-guide-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.p-guide-card {
+  padding: 34px 32px;
+  border-radius: 22px;
+  border: 1px solid var(--d-line);
+  background: var(--d-surface);
+}
+
+.p-guide-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--d-font-heading);
+  font-size: 1.42rem;
+  font-weight: 700;
+}
+
+.p-guide-card h3::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--warm);
+}
+
+.p-guide-card > p {
+  margin-top: 10px;
+  font-size: 13.5px;
+  color: var(--d-muted);
+}
+
+.p-guide-list {
+  margin-top: 22px;
+}
+
+.p-guide-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 13px 0;
+  border-top: 1px solid var(--d-line);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.p-guide-list li:first-child {
+  border-top: 0;
+}
+
+.p-guide-list dt,
+.p-guide-list .gl-k {
+  flex: 0 0 auto;
+  font-weight: 600;
+  color: var(--d-ink);
+}
+
+.p-guide-list dd,
+.p-guide-list .gl-v {
+  margin: 0;
+  text-align: right;
+  color: var(--d-muted);
+}
+
+@media (max-width: 860px) {
+  .p-guide-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .p-guide-card {
+    padding: 28px 22px;
+  }
+
+  .p-guide-list li {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .p-guide-list dd,
+  .p-guide-list .gl-v {
+    text-align: left;
+  }
+}
+
+/* ---------- 예시 후기 (가상) ---------- */
+
+.p-reviews {
+  background: var(--d-surface);
+}
+
+.p-review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.p-review {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 30px 28px;
+  border-radius: 22px;
+  border: 1px solid var(--d-line);
+  background: var(--d-bg);
+}
+
+.p-review-tag {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--warm-soft);
+  color: #664526;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.p-stars {
+  color: #b78a4f;
+  font-size: 14px;
+  letter-spacing: 0.18em;
+}
+
+.p-review blockquote {
+  flex: 1;
+  font-family: var(--d-font-heading);
+  font-size: 1.04rem;
+  line-height: 1.8;
+  color: var(--d-ink);
+}
+
+.p-review cite {
+  font-style: normal;
+  font-size: 13px;
+  color: var(--d-muted);
+}
+
+@media (max-width: 960px) {
+  .p-review-grid {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+  }
+}
+
+/* ---------- 예약 문의 ---------- */
+
+.p-reserve-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.p-reserve-info {
+  padding: 36px 32px;
+  border-radius: 22px;
+  background: var(--d-accent);
+  color: #f1ecdf;
+}
+
+.p-reserve-info .d-kicker {
+  color: #e4d5b8;
+}
+
+.p-reserve-info h3 {
+  margin-top: 14px;
+  font-family: var(--d-font-heading);
+  font-size: 1.7rem;
+  line-height: 1.4;
+}
+
+.p-reserve-info p {
+  margin-top: 14px;
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: #d7d2c3;
+}
+
+.p-reserve-phone {
+  display: block;
+  margin-top: 26px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  font-family: var(--d-font-display);
+  font-size: 1.8rem;
+  letter-spacing: 0.02em;
+  color: #fff;
+  text-decoration: none;
+}
+
+.p-reserve-phone small {
+  display: block;
+  margin-bottom: 4px;
+  font-family: "Pretendard Variable", Pretendard, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: #cfc7b3;
+}
+
+.p-reserve-info ul {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13.5px;
+  color: #d7d2c3;
+}
+
+.p-reserve-info li {
+  position: relative;
+  padding-left: 16px;
+}
+
+.p-reserve-info li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #d9c7a3;
+}
+
+.p-reserve-form {
+  padding: 36px 34px;
+  border-radius: 22px;
+  border: 1px solid var(--d-line);
+  background: var(--d-surface);
+}
+
+.p-reserve-form h3 {
+  font-family: var(--d-font-heading);
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.p-reserve-form > p {
+  margin-top: 6px;
+  font-size: 13.5px;
+  color: var(--d-muted);
+}
+
+@media (max-width: 900px) {
+  .p-reserve-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .p-reserve-info,
+  .p-reserve-form {
+    padding: 28px 22px;
+  }
+}
+
+/* ---------- 오시는 길 ---------- */
+
+.p-location-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 36px;
+  align-items: center;
+}
+
+.p-location-info h3 {
+  font-family: var(--d-font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.p-address {
+  margin-top: 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.p-location-info dl {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--d-line);
+}
+
+.p-location-info dt {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--warm);
+}
+
+.p-location-info dd {
+  margin: 4px 0 16px;
+  font-size: 14.5px;
+  color: var(--d-muted);
+}
+
+@media (max-width: 860px) {
+  .p-location-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
