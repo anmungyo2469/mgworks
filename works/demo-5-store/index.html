@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>토운 스튜디오 — 수제 도자기·리빙 브랜드 스토어 (MGWorks 가상 데모)</title>
+  <meta name="description" content="가상 데모 — 실제 고객 사례가 아니며 결제 기능은 동작하지 않습니다. 수제 도자기·리빙 브랜드 스토어 토운 스튜디오의 예시 홈페이지입니다. MGWorks 표준 패키지 예시 · 50만 원~ · 5일.">
+  <meta name="theme-color" content="#3b2b21">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233b2b21'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' font-style='italic' font-weight='600' text-anchor='middle' fill='%23f3ebdd'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap">
+  <link rel="stylesheet" href="../../assets/css/demo-common.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="store-demo" id="top">
+
+  <div class="demo-notice" role="note">
+    <strong>가상 데모 — 실제 고객 사례가 아니며, 결제 기능은 동작하지 않습니다</strong><span class="dn-sep">·</span>MGWorks 표준 패키지 예시 · 50만 원~ · 5일
+  </div>
+
+  <header class="demo-header">
+    <div class="d-wrap">
+      <a class="demo-brand" href="#top" aria-label="토운 스튜디오 — 맨 위로">
+        <small>Toun Studio</small>
+        <strong>토운 스튜디오</strong>
+      </a>
+      <nav class="demo-nav" id="demo-nav" aria-label="주요 메뉴">
+        <a href="#about">브랜드</a>
+        <a href="#shop">상품</a>
+        <a href="#guide">배송 · 제작</a>
+      </nav>
+      <div class="st-header-tools">
+        <button class="st-cart-btn" type="button" id="cart-open" aria-controls="cart-drawer" aria-expanded="false" aria-label="장바구니 열기 (0개)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="st-cart-label">장바구니</span>
+          <span class="st-cart-count" id="cart-count" data-cart-count>0</span>
+        </button>
+        <button class="demo-toggle" type="button" aria-controls="demo-nav" aria-expanded="false" aria-label="메뉴 열기">
+          <span class="bars" aria-hidden="true"></span>
+          <span>메뉴</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== 히어로 ===== -->
+    <section class="st-hero" aria-labelledby="st-hero-title">
+      <img class="st-hero-bg" src="../../assets/img/store-hero.jpg" alt="흙과 유약의 자연스러운 빛깔을 담은 수제 도자기 머그와 접시, 화병이 놓인 토운 스튜디오 쇼룸 (가상 데모 이미지)" width="1344" height="756">
+      <div class="st-hero-inner">
+        <div class="d-wrap">
+          <p class="st-hero-eyebrow">Toun Studio · Handmade Ceramic &amp; Living</p>
+          <h1 id="st-hero-title">매일 쓰는 그릇에,<br><em>손의 온도</em>를 담습니다.</h1>
+          <p>작은 공방에서 하나씩 빚어 유약을 입히는 수제 도자기와 리빙 오브제입니다. 손때가 번지고 오래 곁에 두는 그릇을 만듭니다.<br><span class="st-hero-tag">가상 브랜드 스토어 데모</span></p>
+          <div class="st-hero-actions">
+            <a class="d-btn d-btn-primary" href="#shop">상품 보기</a>
+            <a class="d-btn d-btn-ghost" href="#guide">배송 · 제작 안내</a>
+          </div>
+          <ul class="st-hero-notes">
+            <li>핸드메이드 도자기</li>
+            <li>소량 제작</li>
+            <li>안전한 포장</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 브랜드 소개 ===== -->
+    <section class="d-section st-about" id="about" aria-labelledby="about-title">
+      <div class="d-wrap st-about-grid">
+        <div class="st-about-copy reveal">
+          <p class="d-kicker">Our Studio</p>
+          <h2 class="d-title" id="about-title">흙과 불, 그리고 조금 느린 시간.</h2>
+          <p class="d-lead">토운 스튜디오는 흙을 빚고 불에 굽는 일을 이어 온 작은 공방입니다. 같은 모양이라도 손으로 빚고 유약을 입히기에 조금씩 다르고, 그 차이를 그릇의 표정으로 생각합니다.</p>
+          <p class="d-lead">이 페이지는 MGWorks의 <strong>가상 브랜드 스토어 데모</strong>입니다. 상품·가격·사진·안내는 모두 가상의 예시이며 실제로 판매하지 않습니다.</p>
+        </div>
+        <ul class="st-about-points reveal" style="--delay: 90ms">
+          <li>
+            <span class="st-point-num" aria-hidden="true">01</span>
+            <strong>손으로 빚는 그릇</strong>
+            <p>물레와 손 성형으로 하나씩 모양을 잡고 유약을 손수 입힙니다. (가상 안내)</p>
+          </li>
+          <li>
+            <span class="st-point-num" aria-hidden="true">02</span>
+            <strong>소량 제작</strong>
+            <p>주문이 들어오면 한 점씩 빚어 가마에 굽습니다. 제작에 5~7일 정도 걸립니다. (가상 안내)</p>
+          </li>
+          <li>
+            <span class="st-point-num" aria-hidden="true">03</span>
+            <strong>매일 쓰는 식기</strong>
+            <p>식기세척기와 전자레인지 사용을 고려한 무광 유약으로 마감했습니다. (가상 안내)</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 상품 목록 ===== -->
+    <section class="d-section st-shop" id="shop" aria-labelledby="shop-title">
+      <div class="d-wrap">
+        <div class="d-head reveal">
+          <p class="d-kicker">Shop</p>
+          <h2 class="d-title" id="shop-title">오늘의 그릇</h2>
+          <p class="d-lead">식기·머그·오브제 8종을 준비했습니다. 상품을 누르면 옵션과 수량을 고르고 장바구니에 담을 수 있습니다. <strong>가상 데모 상품·가격이며 실제 결제는 되지 않습니다.</strong></p>
+        </div>
+
+        <div class="st-filter-row reveal">
+          <div class="st-filters" role="group" aria-label="상품 카테고리 필터">
+            <button class="st-filter is-active" type="button" data-filter="all" aria-pressed="true">전체 <span>8</span></button>
+            <button class="st-filter" type="button" data-filter="tableware" aria-pressed="false">식기 <span>3</span></button>
+            <button class="st-filter" type="button" data-filter="mug" aria-pressed="false">머그·컵 <span>2</span></button>
+            <button class="st-filter" type="button" data-filter="objet" aria-pressed="false">오브제 <span>3</span></button>
+          </div>
+          <p class="st-filter-status" id="filter-status" role="status" aria-live="polite">전체 8개 상품</p>
+        </div>
+
+        <ul class="st-grid" id="product-grid">
+          <li class="st-card" data-category="tableware">
+            <button class="st-card-btn" type="button" data-product="dinnerware" aria-haspopup="dialog">
+              <span class="st-card-media">
+                <img src="../../assets/img/store-dinnerware.jpg" alt="린넨 천 위에 놓인 크림색 밥그릇과 흙빛 국그릇, 앞접시로 구성된 수제 도자기 2인 식기 세트 (토운 스튜디오 가상 데모 이미지)" width="900" height="900" loading="lazy">
+                <span class="st-badge">세트</span>
+              </span>
+              <span class="st-card-body">
+                <span class="st-card-cat">식기</span>
+                <span class="st-card-name">하루 식기 2인 세트</span>
+                <span class="st-card-en">Everyday Tableware Set</span>
+                <span class="st-card-desc">밥그릇·국그릇·앞접시 각 2개, 6점 세트</span>
+                <span class="st-card-foot">
+                  <strong class="st-price">86,000원</strong>
+                  <span class="st-card-more">옵션 보기 <span aria-hidden="true">→</span></span>
+                </span>
+              </span>
+            </button>
+          </li>
+
+          <li class="st-card" data-category="tableware">
+            <button class="st-card-btn" type="button" data-product="plate" aria-haspopup="dialog">
+              <span class="st-card-media">
+                <img src="../../assets/img/store-plate.jpg" alt="손으로 눌러 만든 듯 물결치는 가장자리의 크림색 수제 도자기 접시 (토운 스튜디오 가상 데모 이미지)" width="900" height="900" loading="lazy">
+              </span>
+              <span class="st-card-body">
+                <span class="st-card-cat">식기</span>
+                <span class="st-card-name">달팽이 접시</span>
+                <span class="st-card-en">Wave Rim Plate</span>
+                <span class="st-card-desc">손으로 눌러 만든 물결 가장자리 앞접시</span>
+                <span class="st-card-foot">
+                  <strong class="st-price">32,000원</strong>
+                  <span class="st-card-more">옵션 보기 <span aria-hidden="true">→</span></span>
+                </span>
+              </span>
+            </button>
+          </li>
+
+          <li class="st-card" data-category="tableware">
+            <button class="st-card-btn" type="button" data-product="bowl" aria-haspopup="dialog">
+              <span class="st-card-media">
+                <img src="../../assets/img/store-bowl.jpg" alt="흙빛 갈색 무광 유약의 낮고 넓은 수제 도자기 면기 (토운 스튜디오 가상 데모 이미지)" width="900" height="900" loading="lazy">
+                <span class="st-badge">인기</span>
+              </span>
+              <span class="st-card-body">
+                <span class="st-card-cat">식기</span>
+                <span class="st-card-name">낮은 면기</span>
+                <span class="st-card-en">Low Noodle Bowl</span>
+                <span class="st-card-desc">국물 요리와 비빔밥에 두루 쓰는 넓은 면기</span>
+                <span class="st-card-foot">
+                  <strong class="st-price">26,000원</strong>
+                  <span class="st-card-more">옵션 보기 <span aria-hidden="true">→</span></span>
+                </span>
+              </span>
+            </button>
+          </li>
+
+          <li class="st-card" data-category="mug">
+            <button class="st-card-btn" type="button" data-product="mug" aria-haspopup="dialog">
+              <span class="st-card-media">
+                <img src="../../assets/img/store-mug.jpg" alt="안개 회색 무광 유약의 둥근 손잡이 수제 머그컵 (토운 스튜디오 가상 데모 이미지)" width="900" height="900" loading="lazy">
+                <span class="st-badge">베스트</span>
+              </span>
+              <span class="st-card-body">
+                <span class="st-card-cat">머그 · 컵</span>
+                <span class="st-card-name">안개 머그</span>
+                <span class="st-card-en">Mist Mug</span>
+                <span class="st-card-desc">손에 감기는 둥근 손잡이의 350ml 무광 머그</span>
+                <span class="st-card-foot">
+                  <strong class="st-price">24,000원</strong>
+                  <span class="st-card-more">옵션 보기 <span aria-hidden="true">→</span></span>
+                </span>
+              </span>
+            </button>
+          </li>
+
+          <li class="st-card" data-category="mug">
+            <button class="st-card-btn" type="button" data-product="teacup" aria-haspopup="dialog">
+              <span class="st-card-media">
+                <img src="../../assets/img/store-teacup.jpg" alt="달빛 백 무광 유약의 작은 찻잔과 받침 (토운 스튜디오 가상 데모 이미지)" width="900" height="900" loading="lazy">
+              </span>
+              <span class="st-card-body">
+                <span class="st-card-cat">머그 · 컵</span>
+                <span class="st-card-name">느린 티컵</span>
+                <span class="st-card-en">Slow Teacup</span>
+                <span class="st-card-desc">얇은 입술과 받침이 함께 오는 작은 찻잔</span>
+                <span class="st-card-foot">
+                  <strong class="st-price">22,000원</strong>
+                  <span class="st-card-more">옵션 보기 <span aria-hidden="true">→</span></span>
+                </span>
+              </span>
+            </button>
+          </li>
+
+          <li class="st-card" data-category="objet">
+            <button class="st-card-btn" type="button" data-product="vase" aria-haspopup="dialog">
+              <span class="st-card-media">
+                <img src="../../assets/img/store-vase.jpg" alt="마른 가지를 꽂은 달항아리 모양의 크림색 수제 화병 (토운 스튜디오 가상 데모 이미지)" width="900" height="900" loading="lazy">
+                <span class="st-badge">신상</span>
+              </span>
+              <span class="st-card-body">
+                <span class="st-card-cat">오브제</span>
+                <span class="st-card-name">달빛 화병</span>
+                <span class="st-card-en">Moon Jar Vase</span>
+                <span class="st-card-desc">달항아리에서 영감을 받은 둥근 화병</span>
+                <span class="st-card-foot">
+                  <strong class="st-price">68,000원</strong>
+                  <span class="st-card-more">옵션 보기 <span aria-hidden="true">→</span></span>
+                </span>
+              </span>
+            </button>
+          </li>
+
+          <li class="st-card" data-category="objet">
+            <button class="st-card-btn" type="button" data-product="incense" aria-haspopup="dialog">
+              <span class="st-card-media">
+                <img src="../../assets/img/store-incense.jpg" alt="향을 한 대 꽂은 구름 모양의 달빛 백 향꽂이 (토운 스튜디오 가상 데모 이미지)" width="900" height="900" loading="lazy">
+              </span>
+              <span class="st-card-body">
+                <span class="st-card-cat">오브제</span>
+                <span class="st-card-name">구름 향꽂이</span>
+                <span class="st-card-en">Cloud Incense Holder</span>
+                <span class="st-card-desc">작은 구름 모양을 손으로 빚은 향꽂이</span>
+                <span class="st-card-foot">
+                  <strong class="st-price">28,000원</strong>
+                  <span class="st-card-more">옵션 보기 <span aria-hidden="true">→</span></span>
+                </span>
+              </span>
+            </button>
+          </li>
+
+          <li class="st-card" data-category="objet">
+            <button class="st-card-btn" type="button" data-product="candle" aria-haspopup="dialog">
+              <span class="st-card-media">
+                <img src="../../assets/img/store-candle.jpg" alt="크림 스페클 유약의 촛대와 아이보리 기둥 초 (토운 스튜디오 가상 데모 이미지)" width="900" height="900" loading="lazy">
+              </span>
+              <span class="st-card-body">
+                <span class="st-card-cat">오브제</span>
+                <span class="st-card-name">작은 촛대</span>
+                <span class="st-card-en">Small Candle Stand</span>
+                <span class="st-card-desc">기둥 받침이 있는 촛대, 아이보리 기둥 초 포함</span>
+                <span class="st-card-foot">
+                  <strong class="st-price">36,000원</strong>
+                  <span class="st-card-more">옵션 보기 <span aria-hidden="true">→</span></span>
+                </span>
+              </span>
+            </button>
+          </li>
+        </ul>
+
+        <p class="st-shop-note">※ 상품명·가격·설명·재고는 모두 가상 데모용 예시입니다. 실제 판매·결제·배송은 이루어지지 않습니다.</p>
+      </div>
+    </section>
+
+    <!-- ===== 배송 · 제작 안내 ===== -->
+    <section class="d-section st-guide" id="guide" aria-labelledby="guide-title">
+      <div class="d-wrap">
+        <div class="d-head reveal">
+          <p class="d-kicker">Shipping &amp; Making</p>
+          <h2 class="d-title" id="guide-title">배송 · 제작 안내</h2>
+          <p class="d-lead">아래 기간·요금·정책은 모두 가상 데모용 예시입니다. 실제 제작 시 고객사의 배송·교환 정책으로 교체합니다.</p>
+        </div>
+
+        <div class="st-guide-grid">
+          <article class="st-guide-card reveal">
+            <span class="st-guide-num">01</span>
+            <h3>제작 기간</h3>
+            <p>주문 후 하나씩 빚어 유약을 입히고 가마에 굽습니다. 제작에 <strong>5~7일</strong> 정도 걸립니다. (가상 안내)</p>
+          </article>
+          <article class="st-guide-card reveal" style="--delay: 70ms">
+            <span class="st-guide-num">02</span>
+            <h3>배송 안내</h3>
+            <p><strong>5만 원 이상 무료배송</strong>, 5만 원 미만은 배송비 3,000원입니다. 파손을 막기 위해 이중 박스로 포장합니다. (가상 안내)</p>
+          </article>
+          <article class="st-guide-card reveal" style="--delay: 140ms">
+            <span class="st-guide-num">03</span>
+            <h3>교환 · 반품</h3>
+            <p>수령 후 7일 이내 파손·불량 상품은 새 상품으로 교환해 드립니다. 단순 변심은 왕복 배송비가 발생합니다. (가상 안내)</p>
+          </article>
+          <article class="st-guide-card reveal" style="--delay: 210ms">
+            <span class="st-guide-num">04</span>
+            <h3>결제 연동 안내</h3>
+            <p>이 데모는 <strong>화면 쇼케이스</strong>입니다. 실제 판매 시 스마트스토어·카페24 등과 연동하거나, PG 결제 연동을 <strong>별도 견적</strong>으로 진행합니다.</p>
+          </article>
+        </div>
+
+        <div class="st-guide-note reveal">
+          <div>
+            <strong>이 데모에서 되는 것 / 안 되는 것</strong>
+            <span>장바구니는 브라우저 메모리에만 담기며, 새로고침하면 비워집니다. 어떤 개인정보도 입력받거나 저장하지 않습니다.</span>
+          </div>
+          <ul>
+            <li><strong>되는 것</strong> — 카테고리 필터, 상품 상세에서 옵션·수량 선택, 장바구니 담기·수량 변경·삭제, 상품 합계·배송비·총액 계산</li>
+            <li><strong>안 되는 것</strong> — 실제 주문·결제·재고 차감·배송. 주문하기를 누르면 "데모 화면입니다. 실제 결제는 스마트스토어·카페24 연동 또는 별도 견적으로 진행됩니다." 안내만 표시됩니다.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="demo-footer">
+    <div class="d-wrap">
+      <div class="demo-footer-top">
+        <div>
+          <a class="demo-brand" href="#top" aria-label="토운 스튜디오 — 맨 위로">
+            <small>Toun Studio</small>
+            <strong>토운 스튜디오</strong>
+          </a>
+          <a class="demo-back" href="../../index.html">← MGWorks 데모 목록으로</a>
+        </div>
+        <div class="demo-footer-info">
+          <span>토운 스튜디오 — 수제 도자기·리빙 (가상 브랜드)</span>
+          <span>실제 결제는 스마트스토어·카페24 연동 또는 별도 견적으로 진행됩니다.</span>
+          <span>상품·가격·사진·배송 안내는 모두 가상 데모용 예시입니다.</span>
+        </div>
+      </div>
+      <p class="demo-footer-note">가상 데모 — 실제 고객 사례가 아닙니다. 이 페이지는 MGWorks의 홈페이지 제작 예시(표준 패키지 예시 · 50만 원~ · 5일)로 만든 가상 브랜드 사이트이며, 결제 기능은 동작하지 않습니다.</p>
+    </div>
+  </footer>
+
+  <!-- 데스크톱 플로팅 장바구니 -->
+  <div class="st-float">
+    <button class="st-float-btn" type="button" data-open-cart aria-controls="cart-drawer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      장바구니
+      <span class="st-float-count" data-cart-count>0</span>
+    </button>
+  </div>
+
+  <!-- 모바일 하단 고정 바 -->
+  <nav class="demo-mobile-bar" aria-label="빠른 메뉴">
+    <a class="dmb-call" href="#shop">상품 보기</a>
+    <button class="dmb-cta smb-cart" type="button" data-open-cart aria-controls="cart-drawer">장바구니 <span data-cart-count>0</span></button>
+  </nav>
+
+  <!-- 장바구니 · 상세 보기 공통 배경 -->
+  <div class="st-backdrop" id="st-backdrop" hidden></div>
+
+  <!-- ===== 상품 상세 모달 ===== -->
+  <div class="st-modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="st-modal-panel">
+      <button class="st-close" type="button" id="modal-close" aria-label="상세 보기 닫기">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="st-modal-media">
+        <img id="modal-img" src="../../assets/img/store-mug.jpg" alt="" width="900" height="900">
+        <span class="st-modal-badge" id="modal-badge" hidden></span>
+      </div>
+      <div class="st-modal-body">
+        <p class="st-modal-cat" id="modal-cat">머그 · 컵</p>
+        <h2 class="st-modal-title" id="modal-title">상품 상세</h2>
+        <p class="st-modal-en" id="modal-en">Product Detail</p>
+        <p class="st-modal-price"><strong id="modal-price">0원</strong> <span class="st-modal-unit">VAT 포함 · 가상 가격</span></p>
+        <p class="st-modal-desc" id="modal-desc">상품을 선택하면 설명과 옵션이 표시됩니다.</p>
+        <dl class="st-modal-specs" id="modal-specs"></dl>
+        <div class="st-option-block">
+          <span class="st-option-label" id="modal-opt-label">옵션</span>
+          <div class="st-option-chips" id="modal-options" role="group" aria-labelledby="modal-opt-label"></div>
+        </div>
+        <div class="st-qty-row">
+          <span class="st-option-label">수량</span>
+          <div class="st-qty">
+            <button class="st-qty-btn" type="button" id="modal-qty-minus" aria-label="수량 줄이기">−</button>
+            <span class="st-qty-val" id="modal-qty" aria-live="polite">1</span>
+            <button class="st-qty-btn" type="button" id="modal-qty-plus" aria-label="수량 늘리기">+</button>
+          </div>
+        </div>
+        <div class="st-modal-actions">
+          <button class="d-btn d-btn-primary st-modal-add" type="button" id="modal-add">장바구니 담기</button>
+        </div>
+        <p class="st-modal-note">데모 화면 — 실제 결제는 스마트스토어·카페24 연동 또는 별도 견적</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 장바구니 드로어 ===== -->
+  <aside class="st-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+    <div class="st-drawer-head">
+      <h2 id="cart-title">장바구니 <span class="st-drawer-count" id="drawer-count">0</span></h2>
+      <button class="st-close" type="button" id="cart-close" aria-label="장바구니 닫기">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="st-drawer-body">
+      <p class="st-cart-empty" id="cart-empty">장바구니가 비어 있습니다. 마음에 드는 그릇을 담아 보세요.</p>
+      <ul class="st-cart-list" id="cart-list"></ul>
+    </div>
+    <div class="st-drawer-foot" id="cart-foot" hidden>
+      <dl class="st-summary">
+        <div><dt>상품 합계</dt><dd id="sum-subtotal">0원</dd></div>
+        <div><dt>배송비</dt><dd id="sum-shipping">0원</dd></div>
+        <div class="st-summary-total"><dt>총 결제 예정 금액 <small>(가상)</small></dt><dd id="sum-total">0원</dd></div>
+      </dl>
+      <p class="st-shipping-hint" id="shipping-hint">5만 원 이상 구매 시 배송비 무료 (가상)</p>
+      <p class="st-order-note">데모 화면 — 실제 결제는 스마트스토어·카페24 연동 또는 별도 견적</p>
+      <button class="d-btn d-btn-primary st-order-btn" type="button" id="order-btn">주문하기</button>
+      <p class="st-order-status" id="order-status" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <div class="st-toast" id="st-toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
